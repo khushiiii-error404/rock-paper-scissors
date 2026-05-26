@@ -3,10 +3,11 @@ button{
     font-size: 32px;
     margin: 10px;
     background-color: rgb(255, 255, 255);
-    border: none;
-    border-radius: 20%;
+    border: 5px dotted pink;
+    border-radius: 30px;
     color: rgb(190, 15, 132);
     box-shadow: 0 0 10px pink;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 button:hover{
@@ -21,7 +22,7 @@ button:hover{
     color: rgb(161, 59, 110);
     border: 2px solid rgb(255, 0, 140);
     font-size: 20px;
-    margin  : 40px 1500px 0px 70px;
+    margin  : 40px 1200px 0px 70px;
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -32,13 +33,43 @@ button:hover{
     display: flex;
     justify-content: space-around;
     align-items: center;
+    margin-top: -40px;
 }
 
 #images{
 display: flex;
 height: 500px;
-justify-content: space-between;
+gap: 150px;
+margin-top: 4px;
 }
+
 body{
-    background-image: url("vecteezy_vector-realistic-cute-pink-with-star-background_28647765.jpg");
+    background-image: url("bg.jpg");
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10px;
 }
+
+#message{
+    color: rgb(230, 61, 187);
+    font-size: 20px;
+    margin-left: 1400px;
+    margin-top: -140px;
+    margin-right: 70px;
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px;
+    text-align: justify;
+}
+
+pre{
+    color: rgb(204, 169, 53);
+    background-color: white;
+    border: 7px dashed pink;
+    padding: 0px;
+    font-size: 40px;
+    text-align: center;
+    font-family: cursive;
+    padding: 5px;
+    margin: 0px;
+} 
+
