@@ -1,0 +1,44 @@
+button{
+    padding: 20px 30px;
+    font-size: 32px;
+    margin: 10px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 20%;
+    color: rgb(190, 15, 132);
+    box-shadow: 0 0 10px pink;
+}
+
+button:hover{
+    background-color: grey;
+    cursor: pointer;
+}
+
+#box{
+    background-color: rgb(248, 227, 199);
+    padding: 30px ;
+    border-radius: 30px;
+    color: rgb(161, 59, 110);
+    border: 2px solid rgb(255, 0, 140);
+    font-size: 20px;
+    margin  : 40px 1500px 0px 70px;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+
+#btn{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#images{
+display: flex;
+height: 500px;
+justify-content: space-between;
+}
+body{
+    background-image: url("vecteezy_vector-realistic-cute-pink-with-star-background_28647765.jpg");
+}
