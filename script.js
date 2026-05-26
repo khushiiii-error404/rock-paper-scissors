@@ -10,16 +10,17 @@
             return "scissors";
         }
       }
-    
+    const result = document.querySelector("#result");
              
         function playRound(humanChoice, getComputerChoice){
                if (humanChoice.toLowerCase()== "rock" && getComputerChoice == "rock" || humanChoice.toLowerCase()== "paper" && getComputerChoice == "paper" || humanChoice.toLowerCase()== "scissors" && getComputerChoice == "scissors"){
+                result.textContent = "Result : It's a tie!!"
                 }
                else if (humanChoice.toLowerCase()== "rock" && getComputerChoice == "paper" || humanChoice.toLowerCase()== "paper" && getComputerChoice == "scissors"  || humanChoice.toLowerCase()== "scissors" && getComputerChoice == "rock"){
-                  console.log("You lost! Better luck next time");
+                  result.textContent="Result : You lost! Better luck next time";
                 }
                 else { 
-                  console.log("You won!!");
+                  result.textContent = " Result : You won!!";
                 }
                }
 
